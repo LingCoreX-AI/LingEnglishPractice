@@ -2,23 +2,23 @@
 
 [简体中文](README.md) | English
 
-Practice English sentences and individual words on Android. The app prepares each exercise and scores it on the device. Recordings do not need to be uploaded.
+Practice English sentences and individual words on Android. The app uses LingTTS to play spoken examples and scores your recordings on the device.
 
 ## Downloads
 
-The current version is **0.2.2 Preview**. It supports Android 6.0 (API 23) and above on `arm64-v8a` and `x86_64`.
+The demo is **0.2.3 Preview** and the scoring SDK is **0.2.2 Preview**. Both support Android 6.0 (API 23) and above on `arm64-v8a` and `x86_64`.
 
 | Download | Use |
 | --- | --- |
-| [Demo APK](https://github.com/LingCoreX-AI/LingEnglishPractice/releases/download/v0.2.2-preview/english-practice-demo-0.2.2-preview.apk) | Install the app to try it on your device |
+| [Demo APK](https://github.com/LingCoreX-AI/LingEnglishPractice/releases/download/v0.2.3-preview/english-practice-demo-0.2.3-preview.apk) | Try offline reference playback and scoring |
 | [Android SDK (AAR)](https://github.com/LingCoreX-AI/LingEnglishPractice/releases/download/v0.2.2-preview/english-practice-sdk-0.2.2-preview.aar) | Integrate pronunciation assessment into your app |
 
-[Release notes and SHA-256 checksums](https://github.com/LingCoreX-AI/LingEnglishPractice/releases/tag/v0.2.2-preview)
+[Demo release notes and SHA-256 checksum](https://github.com/LingCoreX-AI/LingEnglishPractice/releases/tag/v0.2.3-preview)
 
 ## Try the demo
 
 1. Install the APK and open **英语跟读评估版**. The demo interface is in Simplified Chinese.
-2. Tap **用示例评分** to score the included recording. You can also choose a preset or enter your own English sentence or word from the drop-down menu.
+2. Choose a preset or enter an English sentence or word from the drop-down menu. Tap **听示范** to listen to an offline LingTTS example. The default exercise also offers **用示例评分**, which scores a bundled recording.
 3. Tap **开始录音** and allow microphone access. When you finish reading, tap **结束录音并评分** to see your scores and replay individual syllables.
 
 Sentences receive overall, pronunciation, fluency and prosody scores. Individual words receive a pronunciation score and syllable feedback.
